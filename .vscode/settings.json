@@ -1,0 +1,28 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd /Users/admin/Downloads/dropyard && python3 - <<'PY'\nimport pathlib\ntext = pathlib\\.Path\\('css/style\\.css'\\)\\.read_text\\(\\)\ncount=0\nfor i,ch in enumerate\\(text\\):\n    if ch=='\\{': count \\+=1\n    elif ch=='\\}': count -=1\n    if count < 0:\n        print\\('negative at', i, repr\\(text\\[max\\(0,i-20\\):i\\+20\\]\\)\\)\n        break\nprint\\('final count', count\\)\nPY$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python3 -c \"from pathlib import Path; print\\(len\\(Path\\('css/style\\.css'\\)\\.read_text\\(\\)\\.splitlines\\(\\)\\)\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd /Users/admin/Downloads/dropyard && python3 - <<'PY'\nfrom pathlib import Path\ntext = Path\\('css/style\\.css'\\)\\.read_text\\(\\)\\.splitlines\\(\\)\nfor i,line in enumerate\\(text\\[:25\\],1\\):\n    print\\(f'\\{i\\}: \\{line\\}'\\)\nPY$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python3 -c \"from pathlib import Path; lines=Path\\('css/style\\.css'\\)\\.read_text\\(\\)\\.splitlines\\(\\); print\\('1:', lines\\[0\\]\\[:120\\]\\); print\\('2:', lines\\[1\\]\\); print\\('3:', lines\\[2\\]\\); print\\('4:', lines\\[3\\]\\); print\\('5:', lines\\[4\\]\\); print\\('6:', lines\\[5\\]\\); print\\('7:', lines\\[6\\]\\); print\\('8:', lines\\[7\\]\\[:120\\]\\);\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python3 -c \"from pathlib import Path; lines=Path\\('css/style\\.css'\\)\\.read_text\\(\\)\\.splitlines\\(\\); print\\('8',lines\\[7\\]\\); print\\('9',lines\\[8\\]\\); print\\('10',lines\\[9\\]\\); print\\('11',lines\\[10\\]\\); print\\('12',lines\\[11\\]\\); print\\('13',lines\\[12\\]\\); print\\('14',lines\\[13\\]\\[:120\\]\\+'\\.\\.\\.'\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd /Users/admin/Downloads/dropyard && python3 - <<'PY'\nfrom pathlib import Path\nlines = Path\\('css/style\\.css'\\)\\.read_text\\(\\)\\.splitlines\\(\\)\nfor i in range\\(28,35\\):\n    print\\(f'\\{i\\+1\\}: \\{repr\\(lines\\[i\\]\\)\\}'\\)\nPY$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
